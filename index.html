@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>Type Clash: Battle of the Keys</title>
+    <meta name="description" content="Steampunk Meets Cyberpunk Real-Time Multiplayer Typing Combat Fighter" />
+    
+    <!-- Mobile Web App & PWA Settings -->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Type Clash" />
+    <meta name="theme-color" content="#0c0a09" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/icon.svg" />
+
+    <!-- Social Meta -->
+    <meta property="og:title" content="Type Clash: Battle of the Keys" />
+    <meta property="og:description" content="Steampunk Meets Cyberpunk Real-Time Multiplayer Typing Combat Fighter" />
+    <meta property="og:type" content="website" />
+  </head>
+  <body class="bg-stone-950 text-stone-100 overflow-x-hidden select-none">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').catch(err => {
+            console.log('SW registration error:', err);
+          });
+        });
+      }
+    </script>
+  </body>
+</html>
+

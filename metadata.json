@@ -1,0 +1,6 @@
+{
+  "name": "Type Clash: Battle of the Keys - Game Design Document",
+  "description": "Comprehensive Game Design Document (GDD) and Interactive Combat Prototype for Type Clash: Battle of the Keys — a steampunk/cyberpunk real-time multiplayer typing combat fighter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
